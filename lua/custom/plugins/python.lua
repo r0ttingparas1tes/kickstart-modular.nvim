@@ -4,7 +4,7 @@ vim.lsp.config('ruff', {
   end,
 })
 
-vim.lsp.enable { 'pyright', 'ruff' }
+vim.lsp.enable { 'ty', 'ruff' }
 
 -- Formatting
 local conform = require 'conform'

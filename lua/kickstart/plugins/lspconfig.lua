@@ -171,6 +171,7 @@ require('mason-lspconfig').setup {
 local ensure_installed = vim.tbl_keys(servers or {})
 vim.list_extend(ensure_installed, {
   -- You can add other tools here that you want Mason to install
+  'ty', 'ruff', 'debugpy', 'bash-language-server', 'shellcheck', 'shfmt', 'json-lsp', 'markdownlint',
 })
 
 require('mason-tool-installer').setup { ensure_installed = ensure_installed }
